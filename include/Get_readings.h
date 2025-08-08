@@ -7,14 +7,13 @@
 #define R3 A1
 #define R2 A2
 #define R1 A3
-#define R0 A4
-#define L0 A5
-#define L1 A6
-#define L2 A7
-#define L3 A8
-#define L4 A9
+#define C0 A4
+#define L1 A5
+#define L2 A6
+#define L3 A7
+#define L4 A8
 
-extern const int IR_PINS[10];
+extern const int IR_PINS[9];
 
 void IR_pin_configuration();
 void read_IR_sensors(int readings[10]);

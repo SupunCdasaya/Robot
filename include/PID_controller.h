@@ -3,6 +3,12 @@
 
 #include <Arduino.h>
 
+#define KP  15.0 // Proportional gain
+#define KD  8 // Derivative gain
+#define kI  0.0 // Integral gain (not used in this example)
+
+
 int calculate_error(const int digital[10]);
+int compute_pid(int error, int pre_error, float Kp, float Kd);
 
 #endif // PID_CONTROLLER_H

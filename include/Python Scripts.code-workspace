@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"name": "Python Scripts",
+			"path": "../../../../Python Scripts"
+		},
+		{
+			"name": "CPP_code",
+			"path": "../../../../CPP_code"
+		},
+		{
+			"name": "Robot",
+			"path": ".."
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"ostream": "cpp",
+			"iostream": "cpp"
+		}
+	}
+}

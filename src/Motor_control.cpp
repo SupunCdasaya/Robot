@@ -11,6 +11,7 @@ void motor_pin_configuration() {
   pinMode(RM_BW, OUTPUT);
 }
 
+
 void setMotorSpeed(int leftSpeed, int rightSpeed, int error) {
   analogWrite(LM_EN, leftSpeed + error);
   analogWrite(RM_EN, rightSpeed - error);

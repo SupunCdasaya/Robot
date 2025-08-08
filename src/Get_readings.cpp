@@ -3,7 +3,7 @@
 #include "Get_readings.h"
 
 // Array of IR sensor pins: L4, L3, L2, L1, L0, R0, R1, R2, R3, R4
-const int IR_PINS[10] = {L4, L3, L2, L1, L0, R0, R1, R2, R3, R4};
+const int IR_PINS[9] = {L4, L3, L2, L1, C0, R1, R2, R3, R4};
 
 void IR_pin_configuration() {
     for (int i = 0; i < 10; i++) {
@@ -60,11 +60,4 @@ void digitalize_with_calibrated_threshold(const int analog_readings[10], const i
     for (int i = 0; i < 10; i++) {
         digital[i] = (analog_readings[i] > thresholds[i]) ? 1 : 0;
     }
-    // Print the digitalized array
-    Serial.print("Digitalized: ");
-    for (int i = 0; i < 10; i++) {
-        Serial.print(digital[i]);
-        if (i < 9) Serial.print(", ");
-    }
-    Serial.println();
 }

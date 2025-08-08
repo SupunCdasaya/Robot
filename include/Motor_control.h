@@ -4,12 +4,12 @@
 #include <Arduino.h>
 
 // Define motor control pins
-#define LM_EN 6
-#define LM_BW 26
-#define LM_FW 28
-#define RM_EN 7
-#define RM_BW 22
-#define RM_FW 24
+#define LM_EN 5
+#define LM_BW 25
+#define LM_FW 23
+#define RM_EN 6
+#define RM_BW 27
+#define RM_FW 29
 
 
 void motor_pin_configuration();
